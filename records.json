@@ -1,0 +1,12 @@
+{
+  "participants": 1,
+  "right": 1,
+  "wrong": 0,
+  "users": {
+    "5664750816": {
+      "answered": true,
+      "answer": "B",
+      "result": "right"
+    }
+  }
+}
